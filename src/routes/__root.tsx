@@ -30,14 +30,18 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Smart agri advisor" },
+      { name: "description", content: "Smart Farm Advisor provides AI-powered crop recommendations for farmers." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Smart agri advisor" },
+      { property: "og:description", content: "Smart Farm Advisor provides AI-powered crop recommendations for farmers." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Smart agri advisor" },
+      { name: "twitter:description", content: "Smart Farm Advisor provides AI-powered crop recommendations for farmers." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/102032a2-6422-4d3f-986b-c654f3b32cac" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/102032a2-6422-4d3f-986b-c654f3b32cac" },
     ],
     links: [
       {
